@@ -5,3 +5,5 @@
     - name: install ngnx
       ansible.bultin.shell:
         cmd: yum install ngnx
+  
+    - name: update state
